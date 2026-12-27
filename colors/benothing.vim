@@ -1,6 +1,6 @@
 " File:        ~/.vim/colors/benothing.vim
 " Author:      Matt Karenbauer
-" Repository:  ---
+" Repository:  https://github.com/20mattk/Be-Nothing
 " Description: Inspired by album art colors of "Be Nothing." by Boston Manor.
 " Last Change: 2026-12-27
 
